@@ -1,20 +1,35 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# eScire PM · Teams Micromanagement
 
-# Run and deploy your AI Studio app
+Interfaz React para coordinar trabajo técnico de eScire desde un espacio compartible en Microsoft Teams.
 
-This contains everything you need to run your app locally.
+## Funciones principales
 
-View your app in AI Studio: https://ai.studio/apps/drive/144MLGcMkwXSVLpu8eSXNI1ZJP8o4dhHV
+- Selección inicial del coordinador que usará la plataforma.
+- Alta de personas técnicas por coordinador con rol, correo, especialidad y capacidad semanal.
+- Registro de actividades con proyecto, responsable técnico, esfuerzo, horas previstas, fecha compromiso y notas.
+- Campo de URL de ActiveCollab por actividad para trazabilidad operativa.
+- Seguimiento de estados, cierre con horas reales y cálculo de eficiencia.
+- Vista global para líderes con carga por coordinador, enlaces de ActiveCollab y tabla consolidada.
+- Persistencia local mediante `localStorage` para conservar el workspace en el navegador o pestaña de Teams.
+- Exportación e importación de respaldos JSON para compartir el avance operativo en el canal de Teams.
 
-## Run Locally
+## Desarrollo
 
-**Prerequisites:**  Node.js
+```bash
+npm install
+npm run dev
+```
 
+## Validación
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm run test
+```
+
+## Compartir en Teams
+
+Consulta [`TEAMS_DEPLOYMENT.md`](./TEAMS_DEPLOYMENT.md) para publicar la carpeta `dist/` como pestaña web en Teams y usar respaldos JSON compartidos por el canal.
+## Usar con ChatGPT Business
+
+Para que usuarios del workspace de ChatGPT de eScire la usen junto con un GPT interno, consulta [`CHATGPT_WORKSPACE_SETUP.md`](./CHATGPT_WORKSPACE_SETUP.md). Incluye instrucciones listas para copiar en el GPT Builder y compartir el asistente con el workspace.
+
